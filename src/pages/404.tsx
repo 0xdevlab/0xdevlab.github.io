@@ -1,11 +1,13 @@
 import { Link, type HeadFC } from 'gatsby';
 import Seo from '../components/Seo';
 import Starfield from '../components/Starfield';
+import Cursor from '../components/Cursor';
 
 export default function NotFoundPage() {
   return (
     <>
       <Starfield />
+      <Cursor />
       <main className="centered">
         <h1>Page not found</h1>
         <p className="muted">
@@ -16,4 +18,4 @@ export default function NotFoundPage() {
   );
 }
 
-export const Head: HeadFC = () => <Seo title="Page not found · simplydevlab" noindex />;
+export const Head: HeadFC = () => <Seo title="Page not found · xdevlab" noindex />;

@@ -55,7 +55,7 @@ export default function Seo({ title, description, path = '/', noindex = false, c
       <meta property="og:image" content={image} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:image:alt" content="simplydevlab: Building, learning, crafting. Portfolio of Dann Russell Molina" />
+      <meta property="og:image:alt" content="xdevlab: Building, learning, crafting. Portfolio of Dann Russell Molina" />
 
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={pageTitle} />

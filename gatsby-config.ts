@@ -2,9 +2,9 @@ import type { GatsbyConfig } from 'gatsby';
 
 const config: GatsbyConfig = {
   siteMetadata: {
-    title: 'simplydevlab',
+    title: 'xdevlab',
     description:
-      'simplydevlab is the personal portfolio of Dann Russell Molina, a senior software engineer: Notido (formerly SimplyDone), startups in stealth, and experiments in AI, robotics and cybersecurity.',
+      'xdevlab is the personal portfolio of Dann Russell Molina, a senior software engineer: Notido (formerly SimplyDone), startups in stealth, and experiments in AI, robotics and cybersecurity.',
     siteUrl: 'https://simplydevlab.github.io',
   },
   // Served from the root of simplydevlab.github.io, so no pathPrefix.

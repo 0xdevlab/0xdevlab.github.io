@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import type { HeadFC } from 'gatsby';
 import Seo from '../components/Seo';
 import Starfield from '../components/Starfield';
+import Cursor from '../components/Cursor';
 import {
   ArrowIcon,
   CheckIcon,
@@ -13,6 +14,7 @@ import {
   TabsIcon,
 } from '../components/Icons';
 import avatar from '../images/avatar.jpg';
+import xdevlabMark from '../images/xdevlab-mark.png';
 import appStoreBadge from '../images/app-store-badge.svg';
 import notidoIcon from '../images/notido-icon.png';
 import notidoHome from '../images/notido-home.webp';
@@ -24,7 +26,7 @@ const NOTIDO_APP_STORE_URL = 'https://apps.apple.com/app/id6815755294';
 const NOTIDO_SITE_URL = 'https://simplydevlab.github.io/simplydone-site/';
 const SITE_URL = 'https://simplydevlab.github.io/';
 
-const PAGE_TITLE = 'simplydevlab · Building, learning, crafting';
+const PAGE_TITLE = 'xdevlab · Building, learning, crafting';
 
 // Tells search engines who runs the site and what Notido is (schema.org JSON-LD).
 const STRUCTURED_DATA = {
@@ -42,7 +44,7 @@ const STRUCTURED_DATA = {
     {
       '@type': 'WebSite',
       '@id': `${SITE_URL}#website`,
-      name: 'simplydevlab',
+      name: 'xdevlab',
       url: SITE_URL,
       author: { '@id': `${SITE_URL}#person` },
     },
@@ -145,11 +147,16 @@ export default function IndexPage() {
   return (
     <>
       <Starfield />
+      <Cursor />
       <div className="page">
         <header className={`nav${scrolled ? ' scrolled' : ''}`}>
           <div className="wrap">
-            <a className="wordmark" href="#top">
-              simplydev<span>lab</span>
+            <a className="wordmark" href="#top" aria-label="xdevlab home">
+              <img src={xdevlabMark} alt="" width={28} height={28} />
+              <span className="wm" aria-hidden="true">
+                <b>X</b>DEVLAB
+                <i />
+              </span>
             </a>
             <nav className="nav-links" aria-label="Main">
               <a href="#work">Work</a>
@@ -178,7 +185,7 @@ export default function IndexPage() {
               </h1>
               <div className="hero-foot reveal d2">
                 <p className="lead">
-                  <strong>simplydevlab</strong> is my personal portfolio: the apps I've shipped, the startups
+                  <strong>xdevlab</strong> is my personal portfolio: the apps I've shipped, the startups
                   I'm part of, and what I'm learning in AI, robotics and cybersecurity.
                 </p>
                 <div className="byline">
@@ -213,7 +220,7 @@ export default function IndexPage() {
                 </div>
               </div>
 
-              <article className="feature reveal">
+              <article className="feature reveal" data-cursor="gold">
                 <div className="feature-copy">
                   <div className="app-id">
                     <img src={notidoIcon} alt="" width={76} height={76} />
@@ -395,7 +402,7 @@ export default function IndexPage() {
                   </p>
                   <p className="copy">
                     I started as a web developer, moved into mobile apps, then grew into a senior and project
-                    lead role. Today I'm a senior software engineer at another company. simplydevlab is my
+                    lead role. Today I'm a senior software engineer at another company. xdevlab is my
                     personal portfolio, where I share what I build outside of work: my own apps, the startups
                     I'm part of, and experiments in AI, robotics and cybersecurity.
                   </p>
@@ -465,7 +472,7 @@ export default function IndexPage() {
 
         <footer className="site-footer">
           <div className="wrap">
-            <span className="label">© {new Date().getFullYear()} simplydevlab</span>
+            <span className="label">© {new Date().getFullYear()} xdevlab</span>
             <nav className="label" aria-label="Footer">
               <a href={NOTIDO_SITE_URL}>Notido</a>
               <a href={GITHUB_URL}>GitHub</a>
