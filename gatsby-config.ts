@@ -5,9 +5,9 @@ const config: GatsbyConfig = {
     title: '0xdevlab',
     description:
       '0xdevlab is the personal portfolio of Dann Russell Molina, a senior software engineer: Notido (formerly SimplyDone), startups in stealth, and experiments in AI, robotics and cybersecurity.',
-    siteUrl: 'https://simplydevlab.github.io',
+    siteUrl: 'https://0xdevlab.github.io',
   },
-  // Served from the root of simplydevlab.github.io, so no pathPrefix.
+  // Served from the root of 0xdevlab.github.io, so no pathPrefix.
   graphqlTypegen: false,
   // Matches tsconfig's react-jsx, so pages don't need to import React.
   jsxRuntime: 'automatic',

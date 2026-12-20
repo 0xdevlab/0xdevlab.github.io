@@ -1,6 +1,6 @@
 # simplydevlab
 
-Landing page for https://simplydevlab.github.io, built with Gatsby.
+Landing page for https://0xdevlab.github.io, built with Gatsby.
 
 ```
 yarn install

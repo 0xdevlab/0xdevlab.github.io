@@ -22,8 +22,8 @@ import notidoNote from '../images/notido-note.webp';
 const GITHUB_URL = 'https://github.com/DannMolina';
 const NOTIDO_APP_STORE_URL = 'https://apps.apple.com/app/id6815755294';
 // Notido's site still lives at its SimplyDone address.
-const NOTIDO_SITE_URL = 'https://simplydevlab.github.io/simplydone-site/';
-const SITE_URL = 'https://simplydevlab.github.io/';
+const NOTIDO_SITE_URL = 'https://0xdevlab.github.io/simplydone-site/';
+const SITE_URL = 'https://0xdevlab.github.io/';
 
 const PAGE_TITLE = '0xdevlab · Building, learning, crafting';
 

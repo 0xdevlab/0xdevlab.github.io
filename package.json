@@ -2,7 +2,7 @@
   "name": "simplydevlab",
   "version": "0.1.0",
   "private": true,
-  "description": "Landing page for simplydevlab.github.io",
+  "description": "Landing page for 0xdevlab.github.io",
   "scripts": {
     "develop": "gatsby develop",
     "start": "gatsby develop",
