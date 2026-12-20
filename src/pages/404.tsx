@@ -18,4 +18,4 @@ export default function NotFoundPage() {
   );
 }
 
-export const Head: HeadFC = () => <Seo title="Page not found · xdevlab" noindex />;
+export const Head: HeadFC = () => <Seo title="Page not found · 0xdevlab" noindex />;

@@ -197,17 +197,9 @@ em {
 .wordmark {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
 }
 
-.wordmark img {
-  width: 28px;
-  height: 28px;
-  border-radius: 7px;
-  box-shadow: 0 0 0 1px var(--line-2);
-}
-
-/* XDEVLAB with a silver X and the logo's blinking cursor. */
+/* 0xDEVLAB: a dimmer 0, a silver x and the logo's blinking cursor. */
 .wm {
   display: inline-flex;
   align-items: baseline;
@@ -222,6 +214,13 @@ em {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+
+/* The 0 sits a shade darker than the x, as in the logo. */
+.wm b.zero {
+  margin-right: 0.04em;
+  letter-spacing: 0.02em;
+  background-image: linear-gradient(180deg, #b4b4bf 20%, #74747e);
 }
 
 /* Lighter than in the logo files so it still shows at nav size. */
