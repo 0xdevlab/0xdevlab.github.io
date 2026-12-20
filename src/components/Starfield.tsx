@@ -10,19 +10,19 @@ type Star = {
 };
 
 // Roughly one star per this many square CSS pixels.
-const AREA_PER_STAR = 3500;
+const AREA_PER_STAR = 7000;
 
 function createStars(width: number, height: number): Star[] {
   const count = Math.round((width * height) / AREA_PER_STAR);
   return Array.from({ length: count }, () => {
     // Most stars are faint pinpricks; a few are noticeably brighter.
-    const bright = Math.random() < 0.06;
+    const bright = Math.random() < 0.05;
     return {
       x: Math.random() * width,
       y: Math.random() * height,
-      radius: bright ? 1 + Math.random() * 0.8 : 0.3 + Math.random() * 0.7,
-      alpha: bright ? 0.8 + Math.random() * 0.2 : 0.25 + Math.random() * 0.5,
-      twinkleSpeed: 0.4 + Math.random() * 1.6,
+      radius: bright ? 0.9 + Math.random() * 0.6 : 0.3 + Math.random() * 0.5,
+      alpha: bright ? 0.4 + Math.random() * 0.15 : 0.1 + Math.random() * 0.22,
+      twinkleSpeed: 0.2 + Math.random() * 0.8,
       phase: Math.random() * Math.PI * 2,
     };
   });

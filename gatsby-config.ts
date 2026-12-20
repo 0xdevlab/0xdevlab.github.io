@@ -4,7 +4,7 @@ const config: GatsbyConfig = {
   siteMetadata: {
     title: 'simplydevlab',
     description:
-      'simplydevlab is a software lab by Dann Russell Molina building simple, focused apps, like SimplyDone, a to-do and task app for iPhone and iPad.',
+      'simplydevlab is the personal portfolio of Dann Russell Molina, a senior software engineer: Notido (formerly SimplyDone), startups in stealth, and experiments in AI, robotics and cybersecurity.',
     siteUrl: 'https://simplydevlab.github.io',
   },
   // Served from the root of simplydevlab.github.io, so no pathPrefix.

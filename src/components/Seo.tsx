@@ -45,7 +45,7 @@ export default function Seo({ title, description, path = '/', noindex = false, c
       <title>{pageTitle}</title>
       <meta name="description" content={pageDescription} />
       {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
-      <meta name="theme-color" content="#000000" />
+      <meta name="theme-color" content="#07070a" />
 
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content={metadata.title} />
@@ -55,7 +55,7 @@ export default function Seo({ title, description, path = '/', noindex = false, c
       <meta property="og:image" content={image} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:image:alt" content="simplydevlab: Simple apps for everyday problems" />
+      <meta property="og:image:alt" content="simplydevlab: Building, learning, crafting. Portfolio of Dann Russell Molina" />
 
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={pageTitle} />
