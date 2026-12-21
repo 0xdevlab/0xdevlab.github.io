@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 
 // Elements the ring grows over, and the ones that lean toward the pointer.
 const INTERACTIVE = 'a, button, [data-cursor="hover"]';
-const MAGNETIC = '.btn, .status, .store';
+const MAGNETIC = '.btn, .store';
 // How far a magnetic element moves, as a share of the pointer's offset from its center.
 const PULL_X = 0.2;
 const PULL_Y = 0.3;

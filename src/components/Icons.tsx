@@ -17,21 +17,6 @@ export function CheckIcon({ className }: IconProps) {
   );
 }
 
-export function ArrowIcon({ className = 'arrow' }: IconProps) {
-  return (
-    <svg className={className} viewBox="0 0 16 16" aria-hidden="true">
-      <path
-        d="M3 8h10M9 4l4 4-4 4"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
 export function GitHubIcon({ className }: IconProps) {
   return (
     <svg className={className} viewBox="0 0 16 16" aria-hidden="true">
@@ -52,53 +37,12 @@ export function TabsIcon({ className }: IconProps) {
   );
 }
 
-export function SparkIcon({ className }: IconProps) {
-  return (
-    <svg className={className} viewBox="0 0 20 20" aria-hidden="true">
-      <path
-        d="M10 2.5l1.8 4.7 4.7 1.8-4.7 1.8L10 15.5l-1.8-4.7L3.5 9l4.7-1.8z"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
-export function ChipIcon({ className }: IconProps) {
+export function LockIcon({ className }: IconProps) {
   return (
     <svg className={className} viewBox="0 0 24 24" aria-hidden="true">
-      <g fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-        <rect x="6" y="6" width="12" height="12" rx="3" />
-        <path d="M9.5 9.5h5v5h-5z" />
-        <path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5" />
-      </g>
-    </svg>
-  );
-}
-
-export function RobotIcon({ className }: IconProps) {
-  return (
-    <svg className={className} viewBox="0 0 24 24" aria-hidden="true">
-      <g fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-        <rect x="4" y="8" width="16" height="11" rx="3" />
-        <path d="M12 8V4.5M12 4.5h.01" />
-        <circle cx="9" cy="13.5" r="1.25" />
-        <circle cx="15" cy="13.5" r="1.25" />
-        <path d="M1.5 12.5v3M22.5 12.5v3" />
-      </g>
-    </svg>
-  );
-}
-
-export function ShieldIcon({ className }: IconProps) {
-  return (
-    <svg className={className} viewBox="0 0 24 24" aria-hidden="true">
-      <g fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M12 2.5l7.5 3v6c0 4.6-3.2 8.4-7.5 10-4.3-1.6-7.5-5.4-7.5-10v-6z" />
-        <rect x="9" y="11" width="6" height="5" rx="1" />
-        <path d="M10.2 11V9.6a1.8 1.8 0 013.6 0V11" />
+      <g fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="5" y="11" width="14" height="10" rx="2" />
+        <path d="M8 11V8a4 4 0 0 1 8 0v3" />
       </g>
     </svg>
   );
